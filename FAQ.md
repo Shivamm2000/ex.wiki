@@ -1,1 +1,1 @@
-FAQ
+Frequently Asked Questions about Firefox performance
