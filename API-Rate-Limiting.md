@@ -1,0 +1,1 @@
+Restricts request rate to protect server resources
