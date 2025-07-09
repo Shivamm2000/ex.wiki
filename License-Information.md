@@ -1,0 +1,1 @@
+Details the legal terms for software usage.
