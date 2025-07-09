@@ -1,3 +1,1 @@
-Good Morning
-
-npm install
+## Best Practices
